@@ -60,4 +60,3 @@ module.exports = {
   mapStatus,
   validatePlivoSignature
 };
-
